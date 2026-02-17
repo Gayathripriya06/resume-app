@@ -1,0 +1,132 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: #fff;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 40px;
+    max-width: 720px;
+    width: 100%;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.6rem;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.upload-section {
+    margin: 30px 0;
+}
+
+.upload-label {
+    display: block;
+    background: rgba(255,255,255,0.2);
+    border: 2px dashed rgba(255,255,255,0.5);
+    border-radius: 12px;
+    padding: 40px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 20px;
+}
+
+.upload-label:hover {
+    background: rgba(255,255,255,0.3);
+}
+
+.upload-icon {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+button {
+    background: #6366f1;
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #4f46e5;
+}
+
+.result {
+    margin-top: 40px;
+    animation: fadeIn 0.6s;
+}
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+.score-box {
+    background: rgba(0,0,0,0.2);
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+#score {
+    font-size: 5.5rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.score-msg {
+    font-size: 1.3rem;
+    margin-top: 10px;
+}
+
+.feedback {
+    background: rgba(255,255,255,0.12);
+    border-radius: 12px;
+    padding: 25px;
+    margin: 20px 0;
+    text-align: left;
+}
+
+h3 {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    color: #e0e7ff;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: rgba(255,255,255,0.08);
+    margin: 10px 0;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 1.05rem;
+}
+.file-name-display {
+    margin: 15px 0;
+    font-size: 1rem;
+    color: #e0e7ff;
+    font-weight: 500;
+    min-height: 20px;
+}
