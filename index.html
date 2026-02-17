@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Resume Analyzer – Professional Feedback & Score</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>Smart Resume Analyzer 📄✨</h1>
+        <p>Upload your resume (.txt) → Get score out of 100 + clear feedback on what's good and what to improve for 2026 job market 🚀</p>
+
+        <div class="upload-section">
+            <input type="file" id="resumeFile" accept=".txt" hidden>
+            <label for="resumeFile" class="upload-label">
+                <span class="upload-icon">📄</span>
+                <span>Choose Resume (.txt)</span>
+            </label>
+            <p id="file-name" class="file-name-display">No file selected</p>
+            <button id="analyzeBtn">Analyze Now</button>
+        </div>
+
+        <div id="result" class="result hidden">
+            <div class="score-box">
+                <h2>Your Resume Score</h2>
+                <div id="score">0</div>
+                <p id="score-msg"></p>
+            </div>
+
+            <div class="feedback">
+                <h3>🌟 Strengths</h3>
+                <ul id="strengths"></ul>
+            </div>
+
+            <div class="feedback improvements">
+                <h3>🚀 Improvements & Suggestions</h3>
+                <ul id="improvements"></ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
